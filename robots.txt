@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://ovchinnikovyan3-source.github.io/sitemap.xml
