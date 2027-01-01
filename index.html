@@ -1145,7 +1145,7 @@ textarea.inp:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px
 
   // Reviews. While `url` is empty the page keeps them on this device only (a trial mode, the page says so).
   // The shared list goes live when the address of the server that stores the reviews is put between the quotes.
-  const RV = { url: '', showGroup: true, minText: 10, maxText: 400, perPage: 15, cooldownH: 24 };
+  const RV = { url: 'https://script.google.com/macros/s/AKfycbxvlE3pphhSKf2SbDTpZ6z58nC_D6WfyBtlOeENXLAWf8n4RLwa_ZtroJvUHc0M-rdJ/exec', showGroup: true, minText: 10, maxText: 400, perPage: 15, cooldownH: 24 };
   const WW = 1000, WH = 800, OY = (WH - 700) / 2;               // one coordinate system for every floor
   const FLOORS = ['4', '3', '2', '1', '-1', 'S'];   // 'S' is the second basement, СФЕРА: the same level as '-1', but another set of rooms
   // Rooms that have a plan of their own to show in full; the pill on the selection plate opens it.
